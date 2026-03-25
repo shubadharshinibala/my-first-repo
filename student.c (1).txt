@@ -1,0 +1,15 @@
+
+
+#include <stdio.h>
+int main() {
+char name[50] = "Shubadharshini";
+char dept[50] = "AIDS";
+int year = 1;
+
+printf("Student Details:\n");
+printf("Name: %s\n", name);
+printf("Department: %s\n", dept);
+printf("Year: %d\n", year);
+
+return 0;
+}
